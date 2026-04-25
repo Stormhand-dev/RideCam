@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: RideCam
+## Author: Stormhand
+## Notes: Adjusts camera height for registered mounts (requires UnitXP SP3)
+## SavedVariables: RideCamDB
+
+RideCam.lua
